@@ -1,0 +1,12 @@
+# Copy to .dev.vars for local development. Never commit real values.
+# 32 random bytes, base64url. Generate: node -e "console.log(Buffer.from(crypto.getRandomValues(new Uint8Array(32))).toString('base64url'))"
+TOKEN_ENC_KEY=
+SQUARE_CLIENT_ID=
+SQUARE_CLIENT_SECRET=
+SQUARE_WEBHOOK_SIGNATURE_KEY=
+XERO_CLIENT_ID=
+XERO_CLIENT_SECRET=
+# Phone alerts (web push). Generate a pair with: npm run vapid
+VAPID_PUBLIC_KEY=
+VAPID_PRIVATE_KEY=
+VAPID_SUBJECT=

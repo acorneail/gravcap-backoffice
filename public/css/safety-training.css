@@ -1,0 +1,67 @@
+.st-wrap { max-width: 1080px; }
+.st-lead { margin: 0 0 18px; color: var(--stone-600, #5c574e); }
+.st-grid { display: grid; gap: 14px; }
+.st-card { background: #fff; border: 1px solid var(--stone-200, #e6e1d6); border-radius: 14px; padding: 16px 18px; }
+.st-card h3 { margin: 0 0 6px; font-size: 1.15rem; }
+.st-card p { margin: 0 0 10px; }
+.st-card-top { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
+.st-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.st-video { margin: 8px 0 18px; }
+.st-quiz h3, .st-sign h3, .st-result h3 { margin: 0 0 10px; }
+.st-q { margin: 0 0 16px; padding: 12px 14px; border: 1px solid var(--stone-200, #e6e1d6); border-radius: 12px; background: #faf8f4; }
+.st-q legend { font-weight: 700; padding: 0 6px; }
+.st-choice { display: flex; gap: 10px; align-items: flex-start; margin: 8px 0; cursor: pointer; }
+.st-choice input { margin-top: 4px; }
+.st-missed { margin: 12px 0; }
+.st-missed .st-q.is-wrong { border-color: #c45c3e; background: #fdf3ef; }
+.st-missed .is-right { color: var(--forest-800, #284a36); font-weight: 700; }
+.st-missed .is-picked { text-decoration: line-through; color: #8a3a28; }
+.st-sign { margin-top: 18px; padding: 16px; border-radius: 12px; background: var(--gold-100, #fef5e2); border: 1px solid var(--gold-200, #fae4b6); }
+.st-sign label { display: block; margin: 8px 0; }
+.st-celebrate { text-align: center; padding: 36px 18px 28px; background: linear-gradient(180deg, #1f3a2a 0%, #13241a 100%); color: #fef5e2; border-radius: 16px; position: relative; overflow: hidden; }
+.st-celebrate h2 { margin: 8px 0 6px; font-size: 2rem; color: #f0a92c; }
+.st-celebrate p { margin: 0 auto 16px; max-width: 28em; color: #f7f1e3; }
+.st-celebrate .st-score { font-size: 3rem; font-weight: 700; color: #fff; }
+.st-celebrate .st-burst { position: absolute; inset: 0; pointer-events: none; background:
+  radial-gradient(circle at 20% 30%, rgba(240,169,44,.35), transparent 25%),
+  radial-gradient(circle at 80% 20%, rgba(254,245,226,.2), transparent 22%),
+  radial-gradient(circle at 70% 80%, rgba(240,169,44,.25), transparent 24%);
+  animation: st-pop .7s ease-out; }
+@keyframes st-pop { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: scale(1); } }
+.st-fail { padding: 18px; border-radius: 14px; border: 1px solid #e8c4b8; background: #fff8f6; }
+.st-dash { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.st-dash table { width: 100%; min-width: 720px; border-collapse: collapse; font-size: 0.92rem; }
+.st-dash th, .st-dash td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--stone-200, #e6e1d6); vertical-align: top; }
+.st-dash th { font-size: 0.75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--stone-600, #5c574e); }
+.st-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; align-items: end; }
+.st-filters .input-control, .st-filters select { min-width: 140px; }
+.st-mod-edit .st-q-edit { border: 1px solid var(--stone-200, #e6e1d6); border-radius: 12px; padding: 12px; margin: 0 0 12px; background: #fff; }
+.st-mod-edit .st-choices input[type="text"] { margin-bottom: 6px; }
+.st-map-row { display: flex; gap: 8px; align-items: center; margin: 6px 0; flex-wrap: wrap; }
+.st-totals { display: flex; gap: 16px; flex-wrap: wrap; margin: 0 0 14px; }
+.st-totals b { font-size: 1.4rem; display: block; }
+.st-totals span { color: var(--stone-600, #5c574e); font-size: 0.85rem; }
+.st-reassign { margin-top: 14px; padding: 14px; border-radius: 12px; background: var(--gold-100, #fef5e2); border: 1px solid var(--gold-200, #fae4b6); }
+@media (max-width: 640px) {
+  .st-celebrate h2 { font-size: 1.5rem; }
+  .st-celebrate .st-score { font-size: 2.2rem; }
+  .ck-howto, .st-card-top { flex-direction: column; }
+}
+
+/* This page shares the employee topbar but needs a wider main column than My Schedule. */
+.safety-page .emp-main-inner { max-width: 1080px; }
+@media (max-width: 719px) {
+  .safety-page .emp-topbar {
+    height: auto;
+    min-height: 64px;
+    flex-wrap: wrap;
+    padding: 8px 12px;
+    row-gap: 8px;
+  }
+  .safety-page .emp-topbar .row-actions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 6px;
+  }
+  .safety-page .rb-tabs { position: static; }
+}

@@ -1,0 +1,46 @@
+/* Trivia night (owner only) */
+.tn-status { background: var(--white); border: 1px solid var(--stone-200); border-left: 5px solid var(--stone-300); border-radius: var(--radius-md); padding: 14px 16px; margin-bottom: 18px; box-shadow: var(--shadow-sm, none); }
+.tn-status.live { border-left-color: #2f8a4f; background: #f3faf5; }
+.tn-status h2 { margin: 6px 0 4px; font-size: 20px; }
+.tn-status p { margin: 0; color: var(--stone-600); line-height: 1.45; }
+.tn-head { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin: 4px 0 12px; }
+.tn-head h2 { margin: 0; font-size: 18px; }
+.tn-list { display: grid; gap: 10px; }
+.tn-card { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; background: var(--white); border: 1px solid var(--stone-200); border-left: 4px solid var(--gold-600); border-radius: var(--radius-md); padding: 12px 14px; }
+.tn-card.live { border-left-color: #2f8a4f; box-shadow: 0 0 0 2px rgba(47,138,79,.18); }
+.tn-date { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.tn-date b { font-size: 15px; color: var(--forest-800); text-transform: uppercase; letter-spacing: .04em; }
+.tn-main h3 { margin: 0 0 4px; font-size: 18px; overflow-wrap: anywhere; }
+.tn-facts { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 14px; color: var(--stone-700, #444); }
+.tn-check { margin-top: 8px; font-size: 13px; line-height: 1.4; border-radius: var(--radius-sm); padding: 7px 9px; }
+.tn-check.ok { background: #eef8f1; color: var(--ok-text, #1f6b3b); }
+.tn-check.thin { background: #fff4de; color: var(--warn-text, #7a4b00); font-weight: 600; }
+.tn-check.info { background: #eef3f8; color: #35506b; }
+.tn-acts { display: flex; gap: 8px; }
+.tn-empty { background: var(--white); border: 1px dashed var(--stone-300); border-radius: var(--radius-md); padding: 22px 16px; text-align: center; }
+.tn-empty h3 { margin: 0 0 6px; } .tn-empty p { margin: 0 auto 12px; max-width: 46ch; color: var(--stone-600); }
+.tn-past { margin-top: 18px; font-size: 14px; color: var(--stone-600); } .tn-past ul { margin: 8px 0 0; padding-left: 18px; } .tn-past li { margin: 3px 0; }
+.tn-form { display: grid; gap: 10px; }
+.tn-form .two { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.tn-hint { margin: -4px 0 0; font-size: 12.5px; color: var(--stone-500); }
+.tn-error { color: var(--alert-text); font-weight: 700; font-size: 14px; min-height: 0; }
+.tn-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
+@media (min-width: 700px) {
+  .tn-card { grid-template-columns: 150px minmax(0, 1fr) auto; align-items: start; gap: 6px 16px; }
+  .tn-date { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .tn-form .two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* bar hours */
+.th-card { background: var(--white); border: 1px solid var(--stone-200); border-radius: var(--radius-md); padding: 14px 16px; margin-bottom: 18px; }
+.th-card .tn-head { margin-top: 0; }
+.th-note { margin: 0 0 12px; font-size: 13.5px; color: var(--stone-600); line-height: 1.45; }
+.th-grid { display: grid; gap: 6px; }
+.th-row { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; align-items: end; padding: 8px 10px; border: 1px solid var(--stone-200); border-radius: var(--radius-sm); }
+.th-row.off { background: var(--stone-100, #f5f2ec); } .th-row.off .th-t { opacity: .45; }
+.th-day { grid-column: 1 / -1; display: flex; gap: 8px; align-items: center; font-size: 15px; }
+.th-day input { width: 20px; height: 20px; accent-color: var(--forest-800); }
+.th-t { display: flex; flex-direction: column; gap: 3px; font-size: 12px; font-weight: 700; color: var(--stone-600); }
+.th-t select { border: 1px solid var(--stone-300); border-radius: var(--radius-sm); padding: 7px 8px; font-size: 14.5px; background: var(--white); font-family: inherit; min-width: 0; }
+@media (min-width: 700px) { .th-row { grid-template-columns: 170px 1fr 1fr; } .th-day { grid-column: auto; } .th-grid { max-width: 720px; } }
+.tn-status.closed { border-left-color: var(--gold-600); background: #fffaf0; }

@@ -1,0 +1,17 @@
+.gha.pos-main { max-width: 1100px; }
+.gha h2 { margin: 0 0 4px; font-size: 19px; color: var(--forest-900); }
+.gha-scroll { overflow-x: auto; }
+.gha-ladder, .gha-log { width: 100%; border-collapse: collapse; font-size: 14px; }
+.gha-ladder th, .gha-log th { text-align: left; font-size: 12px; color: var(--stone-500); font-weight: 800; padding: 6px; border-bottom: 1px solid var(--stone-200); }
+.gha-ladder td, .gha-log td { padding: 6px; border-bottom: 1px solid var(--stone-100); vertical-align: top; }
+.gha-ladder input, .gha-ladder select { min-height: 40px; border: 2px solid var(--stone-300); border-radius: 10px; padding: 0 8px; font-size: 15px; width: 100%; }
+.gha-pts { max-width: 90px; } .gha-chk { white-space: nowrap; font-weight: 700; display: flex; gap: 6px; align-items: center; min-height: 40px; } .gha-chk input { width: 18px !important; min-height: 0 !important; }
+.gha-nudge { max-width: 460px; } .gha-nudge input { max-width: 100px; }
+.gha-tables { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.gha-tag { background: var(--stone-100); border: 1px solid var(--stone-200); border-radius: 999px; padding: 4px 6px 4px 12px; font-weight: 700; font-size: 14px; }
+.gha-tag button { border: 0; background: none; color: var(--stone-500); font-size: 16px; cursor: pointer; padding: 0 4px; }
+.gha-addt { display: flex; gap: 8px; align-items: flex-end; } .gha-addt .pos-field { flex: 1; max-width: 360px; margin: 0; }
+.gha-prints { list-style: none; padding: 0; margin: 8px 0 0; display: grid; gap: 8px; }
+.gha-prints li { display: flex; justify-content: space-between; align-items: center; gap: 10px; border: 1px solid var(--stone-200); border-radius: 12px; padding: 12px; }
+.gha-prints b { display: block; } .gha-prints span { font-size: 13px; color: var(--stone-500); }
+.gha-open { color: var(--alert-text); }

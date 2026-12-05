@@ -1,0 +1,20 @@
+.cn-free { background: #fef5e2; color: #6b4300; border-color: #fae4b6; }
+.cn-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 14px; }
+@media (max-width: 900px) { .cn-grid { grid-template-columns: 1fr; } }
+.cn-card { background: #fff; border: 1px solid var(--stone-200, #e3e0d5); border-radius: 14px; padding: 16px 18px; box-shadow: 0 1px 2px rgba(31,58,42,.06); }
+.cn-card h2 { font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #335c44; margin: 0 0 10px; }
+.cn-h2 { margin-top: 16px !important; }
+.cn-list { display: flex; flex-direction: column; gap: 8px; max-height: 300px; overflow: auto; }
+.cn-opt { display: flex; gap: 10px; align-items: flex-start; border: 1.5px solid #e3e0d5; border-radius: 12px; padding: 10px 12px; cursor: pointer; }
+.cn-opt.on { border-color: #335c44; background: #f5f9f6; }
+.cn-opt b { display: block; font-size: 14px; } .cn-opt span { display: block; font-size: 12px; color: #6f6c62; font-weight: 600; }
+.cn-games { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.cn-game { text-align: left; border: 1.5px solid #e3e0d5; border-radius: 12px; padding: 10px 12px; background: #f7f6f2; cursor: pointer; font: inherit; }
+.cn-game.on { border-color: #f0a92c; background: #fef5e2; box-shadow: 0 0 0 2px rgba(240,169,44,.2); }
+.cn-game b { display: block; font-size: 14px; } .cn-game span { display: block; font-size: 12px; color: #6f6c62; margin-top: 2px; font-weight: 600; }
+.cn-card .ev-f { display: flex; flex-direction: column; gap: 4px; margin-top: 10px; }
+.cn-card .ev-f small { font-size: 12px; color: #6f6c62; }
+.cn-warn { background: #fef2db; color: #8c5407; border-radius: 10px; padding: 10px 12px; font-size: 13.5px; font-weight: 600; margin-top: 12px; }
+.cn-acts { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+.cn-live h2 { font-size: 20px; text-transform: none; letter-spacing: 0; color: inherit; margin: 8px 0 4px; }
+.cn-link { font-size: 13px; word-break: break-all; }

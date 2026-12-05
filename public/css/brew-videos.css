@@ -1,0 +1,19 @@
+/* Public no-login list of shared brew-step YouTube clips. */
+.bv-page { background: radial-gradient(circle at 20% 0, #24412f, #0b160f 75%) fixed; color: #f1efe8; min-height: 100vh; margin: 0; }
+.bv-wrap { max-width: 720px; margin: 0 auto; padding: 20px 16px 48px; padding-bottom: max(48px, env(safe-area-inset-bottom)); }
+.bv-hero { text-align: center; margin-bottom: 22px; }
+.bv-hero img { width: 92px; height: auto; }
+.bv-hero h1 { font-size: 28px; margin: 8px 0 4px; line-height: 1.15; color: #fff; }
+.bv-hero p { color: #c9c4b5; margin: 0; }
+.bv-msg { text-align: center; color: #c9c4b5; }
+.bv-list { display: grid; gap: 18px; }
+.bv-step { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 14px; padding: 14px; }
+.bv-step h2 { margin: 0 0 8px; font-size: 18px; color: var(--gold-500, #e0b34d); font-weight: 800; }
+.bv-desc { margin: 0 0 12px; font-size: 15px; line-height: 1.45; color: #e6e2d6; }
+.bv-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; overflow: hidden; }
+.bv-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+@media (min-width: 720px) {
+  .bv-wrap { padding-top: 32px; }
+  .bv-hero h1 { font-size: 34px; }
+  .bv-hero img { width: 110px; }
+}

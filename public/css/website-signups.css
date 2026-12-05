@@ -1,0 +1,10 @@
+.ws-table { width: 100%; border-collapse: collapse; background: var(--card, #fff); }
+.ws-table th, .ws-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line, #e3e0d5); vertical-align: top; }
+.ws-table th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #6f6c62; }
+.ws-table td { font-size: 14px; }
+.ws-empty { padding: 24px; }
+.ws-meta { color: #6f6c62; font-size: 12px; }
+.ws-wrap { overflow-x: auto; }
+@media (max-width: 700px) {
+  .ws-table th:nth-child(n+4), .ws-table td:nth-child(n+4) { display: none; }
+}

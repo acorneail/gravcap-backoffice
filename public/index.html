@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GRAVCAP BREWING · Back Office</title>
+  <link rel="icon" href="/assets/gravcap-logo.png" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/hr.css" />
+  <link rel="stylesheet" href="/css/recipes.css" />
+</head>
+<body>
+  <div class="app-shell" id="adminShell" hidden>
+    <aside class="sidebar" aria-label="Primary navigation">
+      <div class="sidebar-brand">
+        <div class="brand-logo-wrap"><img src="/assets/gravcap-logo.png" alt="Gravcap Brewing" width="206" height="240" /></div>
+        <div>
+          <div class="brand-name">GRAVCAP BREWING</div>
+          <div class="brand-sub">Gravel Capitol Brewery · Oxford, MI</div>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+            <button class="snav-btn" data-route="dashboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><span>Dashboard</span></button>
+        <div class="snav-group" data-nav-group="service">
+          <button type="button" class="snav-group-toggle" aria-expanded="false" aria-controls="snav-panel-service" id="snav-toggle-service">
+            <span class="snav-group-label">Service</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="snav-group-panel" id="snav-panel-service" role="group" aria-labelledby="snav-toggle-service" hidden>
+            <a class="snav-btn" href="/pos.html#tools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 7h6M9 11h6M9 15h3"/></svg><span>Server Ordering</span></a>
+            <a class="snav-btn" href="/guest-hub.html" data-owner-only><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4"/></svg><span>Guest hub</span></a>
+            <a class="snav-btn" href="/stations.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M11 18h2"/></svg><span>Stations &amp; tasks</span></a>
+            <a class="snav-btn snav-preview" href="/preview" data-owner-only><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg><span>Preview station screens</span></a>
+          </div>
+        </div>
+        <div class="snav-group" data-nav-group="events">
+          <button type="button" class="snav-group-toggle" aria-expanded="false" aria-controls="snav-panel-events" id="snav-toggle-events">
+            <span class="snav-group-label">Events</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="snav-group-panel" id="snav-panel-events" role="group" aria-labelledby="snav-toggle-events" hidden>
+            <a class="snav-btn" href="/events.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M14 6v12"/></svg><span>Events &amp; Tickets</span></a>
+            <a class="snav-btn" href="/community-events.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg><span>Recurring Events</span></a>
+            <a class="snav-btn" href="/weekly-digest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10M7 13h6"/></svg><span>Weekly digest</span></a>
+            <a class="snav-btn" href="/reservations.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/><path d="M8 14h3v3H8z"/></svg><span>Party Rooms</span></a>
+            <a class="snav-btn" href="/competition.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M7 6H5a3 3 0 0 0 3 3M17 6h2a3 3 0 0 1-3 3"/></svg><span>Competition</span></a>
+          </div>
+        </div>
+        <div class="snav-group" data-nav-group="tvs">
+          <button type="button" class="snav-group-toggle" aria-expanded="false" aria-controls="snav-panel-tvs" id="snav-toggle-tvs">
+            <span class="snav-group-label">TVs &amp; games</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="snav-group-panel" id="snav-panel-tvs" role="group" aria-labelledby="snav-toggle-tvs" hidden>
+            <a class="snav-btn" href="/tv-switcher" data-owner-only><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><rect x="6" y="6" width="4" height="3"/><rect x="14" y="6" width="4" height="3"/><rect x="9" y="15" width="6" height="3"/></svg><span>TV switcher</span></a>
+            <a class="snav-btn" href="/card-night.html" data-owner-only><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="12" height="16" rx="2"/><path d="M8 21h10a2 2 0 0 0 2-2V7"/><path d="M10 8l-2 3 2 3 2-3z"/></svg><span>Card Night</span></a>
+            <a class="snav-btn snav-preview snav-tn" href="/trivia-night.html" data-owner-only><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg><span>Trivia night</span></a>
+            <a class="snav-btn snav-preview snav-tq" href="/trivia-questions.html" data-owner-only><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8M12 17h.01"/></svg><span>Trivia Questions</span></a>
+            <a class="snav-btn" href="/music"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span>Music catalog</span></a>
+            <a class="snav-btn" href="/scenes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>TV scenes</span></a>
+            <a class="snav-btn" href="/tv-ticker.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M5 14h14"/><path d="M8 21h8M12 17v4"/></svg><span>TV ticker &amp; breaks</span></a>
+          </div>
+        </div>
+        <div class="snav-group" data-nav-group="kitchen">
+          <button type="button" class="snav-group-toggle" aria-expanded="false" aria-controls="snav-panel-kitchen" id="snav-toggle-kitchen">
+            <span class="snav-group-label">Kitchen</span><span class="nav-badge snav-group-badge" hidden>0</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="snav-group-panel" id="snav-panel-kitchen" role="group" aria-labelledby="snav-toggle-kitchen" hidden>
+            <a class="snav-btn" href="/cook-recipes.html" data-cook-link><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 8h6M9 12h4"/></svg><span>Cook Recipes</span><span class="nav-badge" data-cook-badge hidden>0</span></a>
+            <a class="snav-btn" href="/prep-recipes.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg><span>Prep Recipes &amp; Videos</span></a>
+            <a class="snav-btn" href="/recipes.html" data-recipe-link><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M9 8h6M9 12h4"/></svg><span>Recipe Books</span><span class="nav-badge" data-recipe-badge hidden>0</span></a>
+          </div>
+        </div>
+        <div class="snav-group" data-nav-group="staff">
+          <button type="button" class="snav-group-toggle" aria-expanded="false" aria-controls="snav-panel-staff" id="snav-toggle-staff">
+            <span class="snav-group-label">Staff</span><span class="nav-badge snav-group-badge" hidden>0</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="snav-group-panel" id="snav-panel-staff" role="group" aria-labelledby="snav-toggle-staff" hidden>
+            <button class="snav-btn" data-route="staff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Staff &amp; Schedules</span></button>
+            <button class="snav-btn" data-route="requests"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/><path d="M9 15l2 2 4-4"/></svg><span>Schedule Requests</span><span class="nav-badge" data-pending-badge hidden>0</span></button>
+            <button class="snav-btn" data-route="hr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 15l2 2 4-4"/></svg><span>HR Documents</span><span class="nav-badge" data-hr-badge hidden>0</span></button>
+            <a class="snav-btn" href="/safety-training.html#dashboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><span>Safety Training</span></a>
+            <button class="snav-btn" data-route="drinks"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h9v6a4.5 4.5 0 0 1-9 0z"/><path d="M15 5h2.5a2 2 0 0 1 0 5H15"/><path d="M5 21h11"/><path d="M10.5 13.5V21"/></svg><span>Drink Check-ins</span></button>
+          </div>
+        </div>
+        <div class="snav-group" data-nav-group="inventory">
+          <button type="button" class="snav-group-toggle" aria-expanded="false" aria-controls="snav-panel-inventory" id="snav-toggle-inventory">
+            <span class="snav-group-label">Inventory</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="snav-group-panel" id="snav-panel-inventory" role="group" aria-labelledby="snav-toggle-inventory" hidden>
+            <button class="snav-btn" data-route="pours"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 3h8l-1.2 7.2a5 5 0 1 1-5.6 0L8 3z"/><path d="M12 15v6"/><path d="M9 21h6"/></svg><span>Pour Analysis</span></button>
+            <button class="snav-btn" data-route="variance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="3" width="10" height="14" rx="2"/><path d="M9 8h6M9 12h4"/><path d="M4 20h16"/></svg><span>Liquor Variance</span></button>
+            <button class="snav-btn" data-route="uploads"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg><span>Purchases / Uploads</span></button>
+            <button class="snav-btn" data-route="costs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span>Costs &amp; Prices</span></button>
+          </div>
+        </div>
+        <div class="snav-group" data-nav-group="business">
+          <button type="button" class="snav-group-toggle" aria-expanded="false" aria-controls="snav-panel-business" id="snav-toggle-business">
+            <span class="snav-group-label">Business</span><span class="nav-badge snav-group-badge" hidden>0</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="snav-group-panel" id="snav-panel-business" role="group" aria-labelledby="snav-toggle-business" hidden>
+            <button class="snav-btn" data-route="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><span>Settings</span></button>
+            <button class="snav-btn" data-route="xero"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/></svg><span>Xero</span></button>
+            <a class="snav-btn" href="/advertiser-inquiries.html" data-owner-only><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg><span>Advertiser inquiries</span><span class="nav-badge" data-adv-badge hidden>0</span></a>
+            <a class="snav-btn" href="/website-signups.html" data-owner-only><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z"/><path d="M8 8h8M8 12h5"/></svg><span>Website signups</span><span class="nav-badge" data-ws-badge hidden>0</span></a>
+            <a class="snav-btn" href="/website-editor.html" data-owner-only><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/></svg><span>Website editor</span></a>
+            <a class="snav-btn" href="/automations.html" data-owner-only><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Automations</span></a>
+          </div>
+        </div>
+        <div class="snav-group" data-nav-group="manuals">
+          <button type="button" class="snav-group-toggle" aria-expanded="false" aria-controls="snav-panel-manuals" id="snav-toggle-manuals">
+            <span class="snav-group-label">Manuals</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="snav-group-panel" id="snav-panel-manuals" role="group" aria-labelledby="snav-toggle-manuals" hidden>
+            <a class="snav-btn" href="/manuals/Gravcap-owner.pdf" target="_blank" rel="noopener" data-manual="owner"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg><span>Owners Manual</span></a>
+            <a class="snav-btn" href="/manuals/Gravcap-managers.pdf" target="_blank" rel="noopener" data-manual="managers"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg><span>Managers Manual</span></a>
+            <a class="snav-btn" href="/manuals/Gravcap-server.pdf" target="_blank" rel="noopener" data-manual="server"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg><span>Server Manual</span></a>
+            <a class="snav-btn" href="/manuals/Gravcap-bartender.pdf" target="_blank" rel="noopener" data-manual="bartender"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg><span>Bartender Manual</span></a>
+            <a class="snav-btn" href="/manuals/Gravcap-brewer.pdf" target="_blank" rel="noopener" data-manual="brewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg><span>Brewer Manual</span></a>
+            <a class="snav-btn" href="/manuals/Gravcap-cook.pdf" target="_blank" rel="noopener" data-manual="cook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg><span>Cook Manual</span></a>
+          </div>
+        </div>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="sidebar-status"><span class="status-dot">Square</span><span id="sqStatusText">…</span></div>
+        <div class="sidebar-status"><span class="status-dot">Xero</span><span id="xeroStatusText">…</span></div>
+        <div class="sidebar-status"><span id="whoami" class="small"></span><button class="btn btn-sm btn-outline" id="signOutBtn" type="button">Sign out</button></div>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="mobile-brand-mark"><img src="/assets/gravcap-logo.png" alt="Gravcap Brewing" width="206" height="240" /></div>
+          <div class="topbar-titles">
+            <div class="topbar-eyebrow">GRAVCAP BREWING · Back Office</div>
+            <h1 class="topbar-title" id="topbarTitle">Dashboard</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <span class="location-chip">Oxford, MI</span>
+          <span class="example-badge" id="exampleBadge" hidden title="Square and Xero aren't connected yet, so screens show example data">Example data</span>
+        </div>
+      </header>
+      <main class="main-content" id="view" aria-live="polite"></main>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Mobile navigation">
+      <button class="bnav-btn" data-route="dashboard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg><span>Home</span></button>
+            <a class="bnav-btn" href="/pos.html#tools"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 7h6M9 11h6M9 15h3"/></svg><span>Orders</span></a>
+      <button class="bnav-btn" data-route="staff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Staff</span></button>
+      <button class="bnav-btn" data-route="requests"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/><path d="M9 15l2 2 4-4"/></svg><span>Requests</span><span class="nav-badge" data-pending-badge hidden>0</span></button>
+      <button class="bnav-btn" type="button" id="moreNavBtn" aria-expanded="false" aria-controls="moreSheet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="6" r="1.5"/><circle cx="12" cy="12" r="1.5"/><circle cx="12" cy="18" r="1.5"/></svg><span>More</span></button>
+    </nav>
+    <div class="more-sheet" id="moreSheet" hidden>
+      <button class="more-sheet-backdrop" type="button" id="moreSheetBackdrop" aria-label="Close menu"></button>
+      <div class="more-sheet-panel" role="dialog" aria-label="More screens">
+                <div class="more-sheet-title">More</div>
+        <div class="more-group" data-nav-group="service">
+          <button type="button" class="more-group-toggle" aria-expanded="false" aria-controls="more-panel-service" id="more-toggle-service">
+            <span class="more-group-label">Service</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="more-group-panel" id="more-panel-service" role="group" aria-labelledby="more-toggle-service" hidden>
+            <a class="more-item" href="/pos.html#tools"><span>Server Ordering</span></a>
+            <a class="more-item" href="/guest-hub.html" data-owner-only><span>Guest hub</span></a>
+            <a class="more-item" href="/stations.html"><span>Stations &amp; tasks</span></a>
+            <a class="more-item" href="/preview" data-owner-only><span>Preview station screens</span></a>
+          </div>
+        </div>
+        <div class="more-group" data-nav-group="events">
+          <button type="button" class="more-group-toggle" aria-expanded="false" aria-controls="more-panel-events" id="more-toggle-events">
+            <span class="more-group-label">Events</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="more-group-panel" id="more-panel-events" role="group" aria-labelledby="more-toggle-events" hidden>
+            <a class="more-item" href="/events.html"><span>Events &amp; Tickets</span></a>
+            <a class="more-item" href="/community-events.html"><span>Recurring Events</span></a>
+            <a class="more-item" href="/weekly-digest"><span>Weekly digest</span></a>
+            <a class="more-item" href="/reservations.html"><span>Party Rooms</span></a>
+            <a class="more-item" href="/competition.html"><span>Competition</span></a>
+          </div>
+        </div>
+        <div class="more-group" data-nav-group="tvs">
+          <button type="button" class="more-group-toggle" aria-expanded="false" aria-controls="more-panel-tvs" id="more-toggle-tvs">
+            <span class="more-group-label">TVs &amp; games</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="more-group-panel" id="more-panel-tvs" role="group" aria-labelledby="more-toggle-tvs" hidden>
+            <a class="more-item" href="/tv-switcher" data-owner-only><span>TV switcher</span></a>
+            <a class="more-item" href="/card-night.html" data-owner-only><span>Card Night</span></a>
+            <a class="more-item" href="/trivia-night.html" data-owner-only><span>Trivia night</span></a>
+            <a class="more-item" href="/trivia-questions.html" data-owner-only><span>Trivia Questions</span></a>
+            <a class="more-item" href="/music"><span>Music catalog</span></a>
+            <a class="more-item" href="/scenes"><span>TV scenes</span></a>
+            <a class="more-item" href="/tv-ticker.html"><span>TV ticker &amp; breaks</span></a>
+          </div>
+        </div>
+        <div class="more-group" data-nav-group="kitchen">
+          <button type="button" class="more-group-toggle" aria-expanded="false" aria-controls="more-panel-kitchen" id="more-toggle-kitchen">
+            <span class="more-group-label">Kitchen</span><span class="nav-badge snav-group-badge" hidden>0</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="more-group-panel" id="more-panel-kitchen" role="group" aria-labelledby="more-toggle-kitchen" hidden>
+            <a class="more-item" href="/cook-recipes.html" data-cook-link><span>Cook Recipes</span><span class="nav-badge" data-cook-badge hidden>0</span></a>
+            <a class="more-item" href="/prep-recipes.html"><span>Prep Recipes &amp; Videos</span></a>
+            <a class="more-item" href="/recipes.html" data-recipe-link><span>Recipe Books</span><span class="nav-badge" data-recipe-badge hidden>0</span></a>
+          </div>
+        </div>
+        <div class="more-group" data-nav-group="staff">
+          <button type="button" class="more-group-toggle" aria-expanded="false" aria-controls="more-panel-staff" id="more-toggle-staff">
+            <span class="more-group-label">Staff</span><span class="nav-badge snav-group-badge" hidden>0</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="more-group-panel" id="more-panel-staff" role="group" aria-labelledby="more-toggle-staff" hidden>
+            <button class="more-item" data-route="staff"><span>Staff &amp; Schedules</span></button>
+            <button class="more-item" data-route="requests"><span>Schedule Requests</span><span class="nav-badge" data-pending-badge hidden>0</span></button>
+            <button class="more-item" data-route="hr"><span>HR Documents</span><span class="nav-badge" data-hr-badge hidden>0</span></button>
+            <a class="more-item" href="/safety-training.html#dashboard"><span>Safety Training</span></a>
+            <button class="more-item" data-route="drinks"><span>Drink Check-ins</span></button>
+          </div>
+        </div>
+        <div class="more-group" data-nav-group="inventory">
+          <button type="button" class="more-group-toggle" aria-expanded="false" aria-controls="more-panel-inventory" id="more-toggle-inventory">
+            <span class="more-group-label">Inventory</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="more-group-panel" id="more-panel-inventory" role="group" aria-labelledby="more-toggle-inventory" hidden>
+            <button class="more-item" data-route="pours"><span>Pour Analysis</span></button>
+            <button class="more-item" data-route="variance"><span>Liquor Variance</span></button>
+            <button class="more-item" data-route="uploads"><span>Purchases / Uploads</span></button>
+            <button class="more-item" data-route="costs"><span>Costs &amp; Prices</span></button>
+          </div>
+        </div>
+        <div class="more-group" data-nav-group="business">
+          <button type="button" class="more-group-toggle" aria-expanded="false" aria-controls="more-panel-business" id="more-toggle-business">
+            <span class="more-group-label">Business</span><span class="nav-badge snav-group-badge" hidden>0</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="more-group-panel" id="more-panel-business" role="group" aria-labelledby="more-toggle-business" hidden>
+            <button class="more-item" data-route="settings"><span>Settings</span></button>
+            <button class="more-item" data-route="xero"><span>Xero</span></button>
+            <a class="more-item" href="/advertiser-inquiries.html" data-owner-only><span>Advertiser inquiries</span><span class="nav-badge" data-adv-badge hidden>0</span></a>
+            <a class="more-item" href="/website-signups.html" data-owner-only><span>Website signups</span><span class="nav-badge" data-ws-badge hidden>0</span></a>
+            <a class="more-item" href="/website-editor.html" data-owner-only><span>Website editor</span></a>
+            <a class="more-item" href="/automations.html" data-owner-only><span>Automations</span></a>
+          </div>
+        </div>
+        <div class="more-group" data-nav-group="manuals">
+          <button type="button" class="more-group-toggle" aria-expanded="false" aria-controls="more-panel-manuals" id="more-toggle-manuals">
+            <span class="more-group-label">Manuals</span><svg class="snav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="more-group-panel" id="more-panel-manuals" role="group" aria-labelledby="more-toggle-manuals" hidden>
+            <a class="more-item" href="/manuals/Gravcap-owner.pdf" target="_blank" rel="noopener" data-manual="owner"><span>Owners Manual</span></a>
+            <a class="more-item" href="/manuals/Gravcap-managers.pdf" target="_blank" rel="noopener" data-manual="managers"><span>Managers Manual</span></a>
+            <a class="more-item" href="/manuals/Gravcap-server.pdf" target="_blank" rel="noopener" data-manual="server"><span>Server Manual</span></a>
+            <a class="more-item" href="/manuals/Gravcap-bartender.pdf" target="_blank" rel="noopener" data-manual="bartender"><span>Bartender Manual</span></a>
+            <a class="more-item" href="/manuals/Gravcap-brewer.pdf" target="_blank" rel="noopener" data-manual="brewer"><span>Brewer Manual</span></a>
+            <a class="more-item" href="/manuals/Gravcap-cook.pdf" target="_blank" rel="noopener" data-manual="cook"><span>Cook Manual</span></a>
+          </div>
+        </div>
+        <button class="more-item" id="moreSignOut" type="button"><span>Sign out</span></button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/vendor/xlsx.full.min.js"></script>
+  <script type="module" src="/js/admin.js"></script>
+  <script type="module" src="/js/docs-banner.js"></script>
+  <script type="module" src="/js/recipe-badge.js"></script>
+  <script type="module" src="/js/cook-badge.js"></script>
+  <script type="module" src="/js/adv-badge.js"></script>
+  <script type="module" src="/js/website-signups-badge.js"></script>
+</body>
+</html>

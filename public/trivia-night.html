@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1f3a2a" />
+  <meta name="robots" content="noindex" />
+  <title>Trivia night · Gravcap Brewing</title>
+  <link rel="icon" href="/assets/gravcap-logo.png" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/events-admin.css" />
+  <link rel="stylesheet" href="/css/trivia-night.css" />
+</head>
+<body class="employee-page ev-page">
+  <header class="emp-topbar">
+    <div class="emp-topbar-left">
+      <div class="emp-topbar-logo"><img src="/assets/gravcap-logo.png" alt="" width="206" height="240" /></div>
+      <div><div class="topbar-eyebrow">GRAVCAP BREWING · OWNERS ONLY</div><h1 class="emp-topbar-title">Trivia night</h1></div>
+    </div>
+    <div class="row-actions"><a class="btn btn-outline btn-sm" href="/trivia-questions.html">Trivia Questions</a><a class="btn btn-outline btn-sm" href="/tv-switcher">TV switcher</a><a class="btn btn-outline btn-sm" href="/">Back office</a></div>
+  </header>
+  <div class="ev-modebar" id="tnBar">The bar TVs run GravCap Quickfire. During a trivia night you schedule below, they run that night's game and topic instead, then go back to Quickfire when it ends.</div>
+  <main class="ev-main"><div id="tnView" aria-live="polite"><p class="muted">Loading…</p></div></main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/js/trivia-night.js"></script>
+</body>
+</html>

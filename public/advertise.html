@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#13241a" />
+  <title>Advertise your business on GravCap's TVs</title>
+  <meta name="description" content="Local businesses: put your ad on the TVs at GravCap Brewing in Oxford, Michigan, during trivia breaks." />
+  <link rel="icon" href="/assets/gravcap-logo.png" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/tv-ticker.css" />
+  <link rel="stylesheet" href="/css/advertise.css" />
+</head>
+<body class="rw-page adv-page">
+  <main class="adv-wrap">
+    <div class="rw-hero adv-hero">
+      <img src="/assets/gravcap-logo.png" alt="GravCap Brewing" width="206" height="240" />
+      <h1>Advertise your business on GravCap's TVs</h1>
+      <p>GravCap Brewing · Oxford, Michigan</p>
+    </div>
+
+    <div class="adv-grid">
+      <section class="adv-sect" aria-labelledby="h-what">
+        <h2 id="h-what">What it is</h2>
+        <p>Short ads for local businesses shown on the TVs at our bar. Great for plumbers, contractors, salons, shops and more. They run between trivia questions, during GravCap Quickfire breaks, while guests are watching the screen.</p>
+      </section>
+
+      <section class="adv-sect" aria-labelledby="h-how">
+        <h2 id="h-how">How it works</h2>
+        <ol class="adv-steps">
+          <li><b>Tell us about your business.</b> Send the short form below.</li>
+          <li><b>We make or run your ad.</b> Have your own video? We'll run it. No video? We can help put a simple slide together.</li>
+          <li><b>Your ad joins the rotation.</b> It takes its turn with the other ads on our break screens.</li>
+        </ol>
+      </section>
+
+      <section class="adv-sect" aria-labelledby="h-get">
+        <h2 id="h-get">What you get</h2>
+        <ul class="rw-ben adv-ben">
+          <li>Your ad on the big TVs at our bar, during trivia breaks</li>
+          <li>Help making the video or slide, if you want it</li>
+          <li>A real person here at GravCap to answer your questions</li>
+        </ul>
+        <div class="adv-price" id="advPrice" hidden><span>Rates</span><p id="advPriceText">Contact us for rates</p></div>
+      </section>
+    </div>
+
+    <form class="rw-card adv-card" id="advForm" novalidate>
+      <h2>Tell us about your business</h2>
+      <div class="rw-row">
+        <label><span>Your name</span><input name="name" autocomplete="name" maxlength="80" required /></label>
+        <label><span>Business name</span><input name="business" autocomplete="organization" maxlength="100" required /></label>
+      </div>
+      <label><span>Type of business</span><input name="business_type" list="advTypes" maxlength="60" placeholder="Plumber, salon, shop…" required />
+        <datalist id="advTypes"><option value="Plumber"><option value="Contractor"><option value="Electrician"><option value="Salon or barber"><option value="Restaurant or food"><option value="Retail shop"><option value="Auto"><option value="Real estate"><option value="Other"></datalist>
+      </label>
+      <div class="rw-row">
+        <label><span>Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(248) 555-0123" /></label>
+        <label><span>Email</span><input name="email" type="email" inputmode="email" autocomplete="email" maxlength="120" /></label>
+      </div>
+      <label><span>Best way to reach you</span>
+        <select name="preferred_contact"><option value="phone">Phone call</option><option value="text">Text message</option><option value="email">Email</option></select>
+      </label>
+      <label><span>Anything we should know? (optional)</span><textarea name="message" rows="4" maxlength="1000" placeholder="What you do, what you'd like to promote, questions…"></textarea></label>
+      <label class="rw-hp" aria-hidden="true"><span>Website</span><input name="website" tabindex="-1" autocomplete="off" /></label>
+      <label class="rw-agree"><input type="checkbox" name="consent" /><span>It's OK for GravCap Brewing to contact me about advertising. I can ask to stop anytime.</span></label>
+      <div id="advErr"></div>
+      <button type="submit" id="advGo">Send</button>
+    </form>
+    <p class="rw-fine">GravCap Brewing · Oxford, Michigan</p>
+  </main>
+  <script type="module" src="/js/advertise.js"></script>
+</body>
+</html>

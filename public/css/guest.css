@@ -1,0 +1,60 @@
+:root { --f950: #13241a; --f900: #1f3a2a; --f800: #284a36; --gold: #f0a92c; --gold6: #d69018; --cream: #f6f1e4; --ink: #1d1c18; --muted: #6f6c62; }
+* { box-sizing: border-box; }
+body.gh { margin: 0; min-height: 100vh; background: radial-gradient(circle at 20% 0, #24412f, #0b160f 70%) fixed; color: var(--cream); font: 16px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; -webkit-tap-highlight-color: transparent; }
+.gh-top { display: flex; align-items: center; gap: 10px; padding: calc(10px + env(safe-area-inset-top)) 16px 10px; max-width: 560px; margin: 0 auto; }
+.gh-logo { width: 40px; height: auto; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; touch-action: none; }
+.gh-brand { display: flex; flex-direction: column; line-height: 1.05; flex: 1; } .gh-brand b { letter-spacing: .16em; font-size: 17px; color: var(--gold); } .gh-brand span { font-size: 12px; color: #c9c4b5; }
+.gh-avatar { width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--gold); overflow: hidden; padding: 0; background: var(--f800); color: #fff; font-weight: 800; font-size: 18px; cursor: pointer; }
+.gh-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gh-main { max-width: 560px; margin: 0 auto; padding: 4px 14px calc(30px + env(safe-area-inset-bottom)); display: grid; gap: 14px; }
+.gh-hero h1 { margin: 6px 0 4px; font-size: 28px; } .gh-hero p { margin: 0; color: #d9d4c4; }
+.gh-card { background: var(--cream); color: var(--ink); border-radius: 18px; padding: 16px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+.gh-card h3 { margin: 0 0 4px; font-size: 18px; }
+.gh-muted { color: var(--muted); margin: 0 0 10px; font-size: 14px; } body.gh > .gh-main > .gh-muted { color: #c9c4b5; }
+.gh-field { display: grid; gap: 5px; margin: 10px 0; font-weight: 700; font-size: 14px; }
+.gh-field input { font: inherit; font-weight: 400; font-size: 17px; padding: 12px; border: 1px solid #cfcabd; border-radius: 12px; background: #fff; color: var(--ink); width: 100%; }
+.gh-hp { position: absolute; left: -9999px; }
+.gh-check21 { display: flex; gap: 10px; align-items: center; font-weight: 700; margin: 12px 0; } .gh-check21 input { width: 22px; height: 22px; accent-color: var(--f900); }
+.gh-btn { display: block; width: 100%; border: 0; border-radius: 14px; padding: 15px; font: inherit; font-weight: 800; font-size: 17px; background: var(--f900); color: #fff; cursor: pointer; margin-top: 8px; min-height: 52px; }
+.gh-btn.gold { background: var(--gold); color: var(--f950); } .gh-btn.ghost { background: transparent; color: var(--f900); border: 1px solid #cfcabd; }
+.gh-btn:disabled { opacity: .55; }
+.gh-err { color: #9a2924; font-weight: 700; margin: 6px 0 0; min-height: 0; font-size: 14px; } .gh-err:empty { display: none; }
+.gh-fine { font-size: 12.5px; color: var(--muted); margin: 10px 0 0; }
+.gh-selfie { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; width: 150px; height: 150px; margin: 4px auto 6px; border-radius: 50%; border: 3px dashed var(--gold6); background: #fff8e8; color: var(--f900); cursor: pointer; overflow: hidden; padding: 0; font: inherit; }
+.gh-selfie span { font-size: 34px; } .gh-selfie small { font-size: 11px; color: var(--muted); max-width: 110px; text-align: center; }
+.gh-selfie img { width: 100%; height: 100%; object-fit: cover; } .gh-selfie:has(img) { border-style: solid; }
+.gh-selfie.small { width: 110px; height: 110px; }
+.gh-points { text-align: center; padding: 8px 6px 2px; } .gh-points small { color: #c9c4b5; font-size: 15px; }
+.gh-points b { display: block; font-size: 64px; line-height: 1; color: var(--gold); font-weight: 900; } .gh-points span { color: #d9d4c4; font-size: 14px; }
+.gh-points em { display: block; font-style: normal; font-size: 13.5px; color: #d9d4c4; margin-top: 6px; }
+.gh-bar { height: 8px; border-radius: 99px; background: rgba(255,255,255,.15); margin: 10px auto 0; max-width: 300px; overflow: hidden; } .gh-bar i { display: block; height: 100%; background: var(--gold); border-radius: 99px; }
+.gh-code { background: var(--gold); color: var(--f950); border-radius: 18px; padding: 14px; text-align: center; display: grid; gap: 2px; }
+.gh-code small { font-weight: 900; letter-spacing: .14em; font-size: 12px; } .gh-code b { font-size: 44px; letter-spacing: .18em; font-family: ui-monospace, Menlo, monospace; }
+.gh-code em { font-style: normal; font-size: 13px; } .gh-code .gh-link { color: var(--f950); }
+.gh-link { background: none; border: 0; color: var(--f900); text-decoration: underline; font: inherit; font-size: 13.5px; cursor: pointer; padding: 4px; }
+.gh-table-h { display: flex; align-items: baseline; gap: 8px; margin-bottom: 10px; } .gh-table-h span { font-weight: 900; letter-spacing: .14em; font-size: 12px; color: var(--muted); }
+.gh-table-h b { font-size: 30px; color: var(--f900); flex: 1; }
+.gh-svc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.gh-svc button { border: 0; border-radius: 14px; background: var(--f900); color: #fff; padding: 12px 6px; display: grid; gap: 2px; justify-items: center; font: inherit; cursor: pointer; min-height: 104px; }
+.gh-svc button span { font-size: 26px; } .gh-svc button b { font-size: 14.5px; line-height: 1.15; } .gh-svc button small { font-size: 11.5px; color: #c9d6cc; }
+.gh-svc button:disabled { opacity: .6; }
+.gh-scan { display: grid; gap: 4px; text-align: center; } .gh-scan b { font-size: 17px; } .gh-scan span { color: var(--muted); font-size: 14px; }
+.gh-ladder { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.gh-ladder li { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #e3e0d5; border-radius: 12px; padding: 10px; }
+.gh-ladder li.ok { border-color: var(--gold); background: #fff8e8; }
+.gh-ladder .pts { min-width: 52px; text-align: center; font-weight: 900; color: var(--f900); font-size: 18px; } .gh-ladder .nm { flex: 1; font-weight: 700; } .gh-ladder .nm small { display: block; font-weight: 400; color: var(--muted); font-size: 12px; }
+.gh-ladder button { border: 0; border-radius: 10px; background: var(--gold); color: var(--f950); font: inherit; font-weight: 800; font-size: 13.5px; padding: 8px 10px; cursor: pointer; white-space: nowrap; }
+.gh-ladder button:disabled { background: #ece8dc; color: var(--muted); }
+.gh-menu .gh-mi { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 10px; border: 1px solid #e3e0d5; background: #fff; border-radius: 12px; padding: 12px; font: inherit; color: var(--ink); text-align: left; cursor: pointer; margin-top: 6px; }
+.gh-mi b { display: block; } .gh-mi small { color: var(--muted); } .gh-mi i { font-style: normal; font-weight: 800; color: var(--f900); }
+.gh-hist { list-style: none; margin: 0; padding: 0; } .gh-hist li { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-top: 1px solid #e3e0d5; font-size: 14px; }
+.gh-hist small { display: block; color: var(--muted); font-size: 12px; } .gh-hist b { color: #1c5d36; } .gh-hist b.neg { color: #9a2924; }
+.gh-sheet-wrap { position: fixed; inset: 0; z-index: 50; display: flex; align-items: flex-end; justify-content: center; }
+.gh-sheet-bg { position: absolute; inset: 0; background: rgba(0,0,0,.55); border: 0; }
+.gh-sheet { position: relative; background: var(--cream); color: var(--ink); width: 100%; max-width: 560px; border-radius: 20px 20px 0 0; padding: 20px 16px calc(20px + env(safe-area-inset-bottom)); max-height: 90vh; overflow: auto; }
+.gh-sheet h2 { margin: 0 0 6px; } .gh-kicker { margin: 0; font-size: 12px; font-weight: 900; letter-spacing: .14em; color: var(--muted); }
+.gh-opts { display: grid; gap: 8px; margin: 8px 0; }
+.gh-opt { display: flex; align-items: center; gap: 12px; border: 1px solid #cfcabd; background: #fff; border-radius: 12px; padding: 14px; font-weight: 700; font-size: 17px; cursor: pointer; }
+.gh-opt input { width: 20px; height: 20px; accent-color: var(--f900); } .gh-opt:has(input:checked) { border-color: var(--f900); box-shadow: 0 0 0 2px var(--f900) inset; }
+.gh-sent { text-align: center; padding: 16px 0 6px; } .gh-check { width: 64px; height: 64px; border-radius: 50%; background: var(--f900); color: #fff; font-size: 34px; display: flex; align-items: center; justify-content: center; margin: 0 auto 8px; }
+.gh-toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom)); transform: translateX(-50%); background: #0b160f; color: #fff; border: 1px solid var(--gold); border-radius: 12px; padding: 12px 16px; z-index: 60; max-width: 92vw; font-weight: 600; font-size: 15px; box-shadow: 0 8px 24px rgba(0,0,0,.4); }

@@ -1,0 +1,43 @@
+/* Public "Advertise on our TVs" page (advertise.html). Shares the GravCap look of the Rewards sign-up page (.rw-*). */
+.adv-wrap { max-width: 520px; margin: 0 auto; padding: 22px 16px 40px; }
+.adv-hero h1 { font-size: 27px; }
+.adv-grid { display: grid; gap: 14px; margin: 16px 0 18px; }
+.adv-sect { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); border-radius: 14px; padding: 14px 16px; }
+.adv-sect h2 { margin: 0 0 6px; font-size: 18px; color: var(--gold-500); }
+.adv-sect p { margin: 0; line-height: 1.5; color: #e6e2d6; }
+.adv-steps { margin: 0; padding-left: 22px; display: grid; gap: 8px; line-height: 1.45; color: #e6e2d6; }
+.adv-steps b { color: #fff; }
+.adv-ben { margin: 8px 0 0; }
+.adv-price { margin-top: 12px; background: #fff3d6; color: #4d3200; border-radius: 12px; padding: 10px 14px; }
+.adv-price span { display: block; font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: .08em; }
+.adv-price p { margin: 2px 0 0; color: #13241a; font-weight: 800; white-space: pre-line; }
+.adv-card textarea { width: 100%; box-sizing: border-box; border: 1px solid #cfcabd; border-radius: 10px; padding: 11px 12px; font-size: 16px; font-family: inherit; resize: vertical; min-height: 96px; }
+@media (min-width: 900px) {
+  .adv-wrap { max-width: 1040px; padding-top: 34px; }
+  .adv-hero h1 { font-size: 38px; }
+  .adv-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
+  .adv-card { max-width: 640px; margin: 0 auto; }
+}
+
+/* Owner: Advertiser inquiries (advertiser-inquiries.html) */
+.ai-note a { color: inherit; font-weight: 700; }
+.ai-n { display: inline-block; min-width: 18px; padding: 0 6px; margin-left: 4px; border-radius: 999px; background: var(--gold-500); color: #13241a; font-size: 12px; font-weight: 900; text-align: center; line-height: 18px; }
+.ai-list { display: grid; gap: 12px; }
+.ai-card { padding: 14px 16px; display: grid; gap: 10px; border-left: 5px solid var(--stone-300); }
+.ai-card.st-new { border-left-color: var(--gold-500); }
+.ai-card.st-won { border-left-color: #2e8b57; }
+.ai-card.st-lost { opacity: .75; }
+.ai-top { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; }
+.ai-top h2 { margin: 0; font-size: 19px; }
+.ai-sub, .ai-meta, .ai-by { color: var(--stone-500); font-size: 14px; }
+.ai-by { font-size: 12.5px; }
+.ai-st { flex: none; font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: .06em; border-radius: 999px; padding: 4px 10px; background: var(--stone-100); color: var(--stone-600); }
+.ai-st-new { background: var(--gold-500); color: #13241a; } .ai-st-contacted { background: #dbe9f7; color: #1d4a78; } .ai-st-won { background: #d6efdf; color: #1e6b41; } .ai-st-lost { background: #eee; color: #666; }
+.ai-contact { display: flex; flex-wrap: wrap; gap: 8px; }
+.ai-contact .pref { border-color: var(--gold-500); box-shadow: inset 0 0 0 1px var(--gold-500); font-weight: 800; }
+.ai-msg { margin: 0; background: var(--stone-50); border: 1px solid var(--stone-200); border-radius: 10px; padding: 10px 12px; white-space: pre-wrap; line-height: 1.45; overflow-wrap: anywhere; }
+.ai-edit { display: grid; gap: 10px; }
+.ai-edit textarea { width: 100%; box-sizing: border-box; border: 1px solid var(--stone-300); border-radius: 10px; padding: 9px 10px; font: inherit; }
+@media (min-width: 760px) { .ai-edit { grid-template-columns: 180px minmax(0, 1fr); } .ai-list { max-width: 980px; } }
+
+@media (max-width: 520px) { #aiTabs a { padding-left: 10px; padding-right: 10px; font-size: 14px; } }

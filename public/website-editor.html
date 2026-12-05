@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1f3a2a" />
+  <meta name="robots" content="noindex" />
+  <title>Website editor · Gravcap Brewing</title>
+  <link rel="icon" href="/assets/gravcap-logo.png" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/events-admin.css" />
+  <link rel="stylesheet" href="/css/website-editor.css" />
+</head>
+<body class="employee-page ev-page">
+  <header class="emp-topbar">
+    <div class="emp-topbar-left">
+      <div class="emp-topbar-logo"><img src="/assets/gravcap-logo.png" alt="" width="206" height="240" /></div>
+      <div><div class="topbar-eyebrow">GRAVCAP BREWING · Owners</div><h1 class="emp-topbar-title">Website editor</h1></div>
+    </div>
+    <div class="row-actions">
+      <a class="btn btn-outline btn-sm" id="weSite" href="https://gravcap-site.gravcapbrewing.workers.dev" target="_blank" rel="noopener">Open website ↗</a>
+      <a class="btn btn-outline btn-sm" href="/">Back office</a>
+    </div>
+  </header>
+  <main class="ev-main">
+    <p class="ev-note">Every save goes live on the website within a few seconds. In text, <code>{word}</code> glows gold, <code>**word**</code> is bold, and a new line is a line break. <b>Reset</b> puts back the original.</p>
+    <div class="we-tools"><input type="search" id="weSearch" placeholder="Find text on the site…" aria-label="Find text on the site" /></div>
+    <div id="weView" aria-live="polite"><p class="muted">Loading…</p></div>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/js/website-editor.js"></script>
+</body>
+</html>

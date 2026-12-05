@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1f3a2a" />
+  <meta name="robots" content="noindex" />
+  <title>Recurring Events · Gravcap Brewing</title>
+  <link rel="icon" href="/assets/gravcap-logo.png" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/events-admin.css" />
+  <link rel="stylesheet" href="/css/community-events.css" />
+</head>
+<body class="employee-page ev-page">
+  <header class="emp-topbar">
+    <div class="emp-topbar-left">
+      <div class="emp-topbar-logo"><img src="/assets/gravcap-logo.png" alt="" width="206" height="240" /></div>
+      <div><div class="topbar-eyebrow">GRAVCAP BREWING · PLANNING</div><h1 class="emp-topbar-title">Recurring Events</h1></div>
+    </div>
+    <div class="row-actions"><a class="btn btn-outline btn-sm" href="/weekly-digest">Weekly digest</a><a class="btn btn-outline btn-sm" href="/events.html">Events &amp; Tickets</a><a class="btn btn-outline btn-sm" href="/">Back office</a></div>
+  </header>
+  <div class="ev-modebar" id="ceBar">The normal yearly cycle of GravCap, Downtown Oxford and competitor events, plus upcoming Facebook dates. Recurring entries are events that happened in 2 or more different years. Future dates on the calendar are estimates. Newly added recurring events and newly imported upcoming dates appear at the top.</div>
+  <main class="ev-main"><div id="ceView" aria-live="polite"><p class="muted">Loading…</p></div></main>
+  <dialog id="ceDialog" class="ce-dialog" aria-labelledby="ceDlgTitle"></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/js/community-events.js"></script>
+</body>
+</html>

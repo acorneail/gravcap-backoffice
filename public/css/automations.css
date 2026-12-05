@@ -1,0 +1,18 @@
+.au-card { background: var(--card, #fff); border: 1px solid var(--line, #e3e0d5); border-radius: 14px; padding: 16px; margin: 0 0 14px; }
+.au-card h2 { margin: 0 0 4px; font-size: 18px; }
+.au-card > p.muted { margin: 0 0 10px; }
+.au-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.au-list { list-style: none; margin: 8px 0 0; padding: 0; }
+.au-list li { padding: 10px 0; border-bottom: 1px solid #efece3; display: flex; gap: 10px; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
+.au-list li:last-child { border-bottom: 0; }
+.au-list .au-main { flex: 1 1 260px; min-width: 0; font-size: 14px; }
+.au-list .au-main b { display: block; }
+.au-list .au-main small { color: #6f6c62; display: block; overflow-wrap: anywhere; }
+.au-tag { display: inline-block; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; padding: 2px 6px; border-radius: 6px; background: #efece3; color: #4b493f; margin-right: 6px; }
+.au-tag.price { background: #fff3cd; } .au-tag.new { background: #d9f0e1; } .au-tag.removed { background: #f8d7d7; }
+.au-tag.ok { background: #d9f0e1; } .au-tag.bad { background: #f8d7d7; }
+.au-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.au-table th, .au-table td { text-align: left; padding: 8px; border-bottom: 1px solid #efece3; vertical-align: top; }
+.au-table th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: #6f6c62; }
+.au-wrap { overflow-x: auto; }
+.au-switch { display: inline-flex; gap: 8px; align-items: center; font-weight: 600; }
